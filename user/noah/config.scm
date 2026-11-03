@@ -79,6 +79,7 @@
       "chibi-scheme"
       "mit-scheme"
       "zuo"
+      "ghc"
       "python"
       "node"
 
@@ -231,6 +232,7 @@
       "font-gnu-freefont"
       "font-gnu-unifont"
       "font-awesome-nonfree"            ; Icons for Waybar
+      "font-sarasa-gothic"
       "unicode-emoji"
 
       ;; --- CLI Utilities ---
