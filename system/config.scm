@@ -46,6 +46,9 @@
    (append
     (specifications->packages
      '(
+       ;; --- Dsktop Compatibility ---
+       "gsettings-desktop-schemas"
+
        ;; --- Core Window Management ---
        "niri"                  ; The compositor (needed here for session entry)
        "swaylock"              ; Lock screen (best in system for PAM auth)
