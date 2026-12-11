@@ -266,6 +266,7 @@
       ;; --- Virtualization ---
       "qemu"
       "ovmf-x86-64"
+      "virt-manager"
       ))))
 
  ;; Below is the list of Home services.  To search for available
