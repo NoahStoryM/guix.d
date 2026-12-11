@@ -15,7 +15,7 @@
              (gnu services desktop)
              (nongnu packages linux)
              (nongnu system linux-initrd))
-(use-service-modules cups desktop networking ssh xorg pm sound)
+(use-service-modules cups desktop networking ssh xorg pm sound linux)
 
 (operating-system
   [users (include "users.scm")]
@@ -85,6 +85,12 @@
   ;; services, run 'guix system search KEYWORD' in a terminal.
   [services
    (cons*
+    ;; --- Memory Management ---
+    (service zram-device-service-type
+             (zram-device-configuration
+              [size "4G"]
+              [compression-algorithm 'zstd]
+              [priority 100]))
     (service openssh-service-type)
     (simple-service
      'system:default-editor
